@@ -1,0 +1,7 @@
+id, nombre, email
+28,Jenny,jenny@hotmail.com
+
+26,Nerea,nerea@hotmail.com
+
+24,Marta,marta@hotmail.com
+

@@ -1,0 +1,11 @@
+id, clienteId, cantidad, producto
+12,26,2,Camisa
+
+14,28,3,Pantalon corto
+
+13,24,4,Pantalon largo
+
+15,26,1,Trench coat
+
+16,24,2,Falda
+
